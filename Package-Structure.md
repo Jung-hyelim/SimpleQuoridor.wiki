@@ -4,7 +4,7 @@
 
 ### Server
 * com
-** simple
+* * simple
 *** quoridor
 **** controller
 **** model
