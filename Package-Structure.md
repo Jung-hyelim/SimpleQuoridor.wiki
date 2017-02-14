@@ -4,9 +4,9 @@
 
 ### Server
 * com
-* * simple
-* * * quoridor
-* * * * controller
-* * * * model
-* * * * service
-* * * * util
+ * * simple
+ * * * quoridor
+ * * * * controller
+ * * * * model
+ * * * * service
+ * * * * util
