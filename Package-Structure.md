@@ -5,8 +5,8 @@
 ### Server
 * com
  * simple
-  * quoridor
-   * controller
-   * model
-   * service
-   * util
+   * quoridor
+     * controller
+     * model
+     * service
+     * util
