@@ -16,7 +16,7 @@ Lombok을 적용하고 간단히 정리합니다.
   * -vmargs -javaagent:lombok.jar
 8. STS.exe 재시작
 
-### intelliJ에 적용 방법(for Mac)
+### intelliJ에 적용 방법(for Mac) : (window랑의 차이점은 preference vs settings 로 알고있음..)
 1. preference > plugins > browse... > Lombok 검색 > plugin 설치 후 인텔리제이 재시작
 2. compiler > annotation processor > enable .. > 체크
 3. maven dependency 추가
