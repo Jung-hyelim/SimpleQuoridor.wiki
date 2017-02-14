@@ -7,6 +7,6 @@
  * simple
    * quoridor
      * controller
-     * model
-     * service
-     * util
+      * model
+      * service
+      * util
