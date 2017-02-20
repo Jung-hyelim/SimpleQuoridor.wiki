@@ -8,6 +8,9 @@ Welcome to the SimpleQuoridor wiki!
 * lombok : 1.16.14
 
 
+***
+
+
 * 스펙
   - 맵 (17*17 maps)
   - 플레이어 (p1, p2)
