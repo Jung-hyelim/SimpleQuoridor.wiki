@@ -6,6 +6,8 @@ Welcome to the SimpleQuoridor wiki!
 * spring framework version : 4.3.1
 * junit : 4.7
 * lombok : 1.16.14
+* jackson : 2.8.6
+* swagger2 : 2.6.1
 
 
 ***
