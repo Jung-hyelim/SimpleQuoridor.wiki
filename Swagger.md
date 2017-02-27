@@ -1,6 +1,6 @@
 Swagger를 적용하고 정리합니다.
 
-Swagger는 API에 대한 메뉴얼 자동 생성 및 테스트 사이트 생성 기능을 제공한다.
+### Swagger는 API에 대한 메뉴얼 자동 생성 및 테스트 사이트 생성 기능을 제공한다.
 
 ### Swagger2 적용 방법
 
@@ -47,7 +47,7 @@ Swagger는 API에 대한 메뉴얼 자동 생성 및 테스트 사이트 생성 
     	      		"Some custom description of API.",
     	      		"API V1.0",
     	      		"Terms of service",
-    	      		"jhl3646@naver.com",
+    	      		"mail@gmail.com",
     	      		"License of API",
     	      		"API license URL");
     	    		return apiInfo;
