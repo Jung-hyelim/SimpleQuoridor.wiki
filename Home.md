@@ -37,10 +37,8 @@ Welcome to the SimpleQuoridor wiki!
   * 0 : 아무것도 없는 map
   * 1 : 아무것도 없는 wall
   * 2 : wall 설치되어 있음
-  * 3 : wall 설치할 위치
-  * 4 : player1 현재 위치
-  * 5 : player2 현재 위치
-  * 6 : 이동할 위치
+  * 3 : player1 현재 위치
+  * 4 : player2 현재 위치
 
 - json (TODO : 혜림)
 > {
